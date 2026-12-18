@@ -36,22 +36,28 @@
    "min": 48,
    "km": 0,
    "name": "HIIT class"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "calcio",
+   "min": 60,
+   "km": 0,
+   "name": "Football (duration estimated)"
   }
  ],
  "plan": [
   {
    "date": "2026-12-18",
-   "text": "Football",
+   "text": "Football (done)",
    "cats": [
     "calcio"
    ]
   },
   {
    "date": "2026-12-19",
-   "text": "Sweet spot 2×12' + swim 1500",
+   "text": "Sweet spot 2×12' (swim if possible)",
    "cats": [
-    "bici",
-    "nuoto"
+    "bici"
    ]
   },
   {
