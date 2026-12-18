@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-18T11:05:00+01:00",
+ "updated": "2026-12-18T15:20:00+01:00",
  "note": "Written by Claude from Coros files and plans agreed in chat. sessions: cat nuoto|bici|corsa|hiit|calcio, min minutes, km. plan: what is planned on a day, overriding the fixed week.",
  "sessions": [
+  {
+   "date": "2026-12-14",
+   "cat": "corsa",
+   "min": 37,
+   "km": 6.8,
+   "name": "Tempo 3 km + 2.6 km"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "calcio",
+   "min": 57,
+   "km": 0,
+   "name": "Football"
+  },
   {
    "date": "2026-12-16",
    "cat": "nuoto",
@@ -15,6 +29,13 @@
    "min": 54,
    "km": 25.5,
    "name": "Z2 ride, Zwift"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "hiit",
+   "min": 48,
+   "km": 0,
+   "name": "HIIT class"
   }
  ],
  "plan": [
