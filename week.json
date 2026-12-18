@@ -1,8 +1,44 @@
 {
-  "updated": "2026-12-18T10:00:00+01:00",
-  "note": "Sessions with real durations from Coros files, written by Claude. cat: nuoto, bici, corsa, hiit, calcio. min: minutes.",
+  "updated": "2026-12-18T10:15:00+01:00",
+  "note": "Written by Claude from Coros files and plans agreed in chat. sessions: cat nuoto|bici|corsa|hiit|calcio, min minutes, km. plan: what is planned on a day, overriding the fixed week.",
   "sessions": [
-    { "date": "2026-12-16", "cat": "nuoto", "min": 25, "km": 1.03, "name": "Pool swim, send-off 100s" },
-    { "date": "2026-12-17", "cat": "bici", "min": 54, "km": 25.5, "name": "Z2 ride, Zwift" }
+    {
+      "date": "2026-12-16",
+      "cat": "nuoto",
+      "min": 25,
+      "km": 1.03,
+      "name": "Pool swim, send-off 100s"
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "bici",
+      "min": 54,
+      "km": 25.5,
+      "name": "Z2 ride, Zwift"
+    }
+  ],
+  "plan": [
+    {
+      "date": "2026-12-18",
+      "text": "Football",
+      "cats": [
+        "calcio"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Sweet spot 2×12' + swim 1500",
+      "cats": [
+        "bici",
+        "nuoto"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Long run 12 km",
+      "cats": [
+        "corsa"
+      ]
+    }
   ]
 }
