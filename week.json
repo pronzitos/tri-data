@@ -1,0 +1,8 @@
+{
+  "updated": "2026-12-18T10:00:00+01:00",
+  "note": "Sessions with real durations from Coros files, written by Claude. cat: nuoto, bici, corsa, hiit, calcio. min: minutes.",
+  "sessions": [
+    { "date": "2026-12-16", "cat": "nuoto", "min": 25, "km": 1.03, "name": "Pool swim, send-off 100s" },
+    { "date": "2026-12-17", "cat": "bici", "min": 54, "km": 25.5, "name": "Z2 ride, Zwift" }
+  ]
+}
