@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:20:00+01:00",
+ "updated": "2026-12-19T19:40:00+01:00",
  "note": "Written by Claude from Coros files and plans agreed in chat. sessions: cat nuoto|bici|corsa|hiit|calcio, min minutes, km. plan: what is planned on a day, overriding the fixed week.",
  "sessions": [
   {
@@ -55,7 +55,7 @@
   },
   {
    "date": "2026-12-19",
-   "text": "Sweet spot 2×12' (swim if possible)",
+   "text": "Z2 + 2×8' sweet spot",
    "cats": [
     "bici"
    ]
